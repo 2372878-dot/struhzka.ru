@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f2ea" />
+    <meta name="description" content="История и расположение храма Великого Устюга." />
+    <title>Храм Великого Устюга — путеводитель</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="place.css" />
+  </head>
+  <body class="place-page">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Устюг — к карте"><span class="brand-mark">У</span><span class="brand-name">УСТЮГ<span>ПУТЕВОДИТЕЛЬ</span></span></a>
+      <nav class="main-nav" aria-label="Главная навигация"><a href="index.html#map-section">Карта</a><a href="index.html#routes">Маршруты</a><a href="index.html#shop">Мастерская</a></nav>
+    </header>
+    <main id="place-content" class="place-detail section-wrap" aria-live="polite">
+      <a class="back-link" href="index.html#map-section">← Назад к карте</a>
+      <div class="detail-grid">
+        <article class="detail-copy">
+          <div class="eyebrow"><span></span> ПУТЕВОДИТЕЛЬ ПО ВЕЛИКОМУ УСТЮГУ</div>
+          <h1 id="place-title">Загрузка…</h1>
+          <p class="detail-kicker" id="place-label"></p>
+          <p class="detail-period" id="place-period"></p>
+          <div class="detail-story" id="place-story"></div>
+          <p class="accuracy-note">Историческая справка — краткий путеводительный обзор, а не научная атрибуция. Время работы, доступ внутрь и актуальный статус сверяйте по официальным источникам перед поездкой.</p>
+        </article>
+        <aside class="detail-map-card">
+          <div class="detail-map-heading"><span>НАЙТИ НА ЯНДЕКС КАРТАХ</span><span>↗</span></div>
+          <iframe id="yandex-map" title="Поиск храма на Яндекс Картах" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a id="yandex-photo-link" class="yandex-photo-link" target="_blank" rel="noopener noreferrer">Открыть карточку, фотографии и отзывы в Яндекс Картах <span>↗</span></a>
+          <p>Фото публикуются посетителями в Яндекс Картах. Откройте карточку места, чтобы увидеть актуальную галерею и проверить адрес.</p>
+        </aside>
+      </div>
+      <section class="workshop-prompt" aria-label="Мастерская">
+        <div><div class="eyebrow light"><span></span> ПАМЯТЬ О ПРОГУЛКЕ</div><h2>Посмотрите работы устюгской мастерской</h2><p>Деревянная резьба и вещи ручной работы. Фото взяты из предоставленного архива мастерской; названия и цены уточняются отдельно. Это не утверждение, что предметы происходят из данного храма.</p></div>
+        <a href="index.html#shop" class="workshop-button">К работам мастерской <span>↗</span></a>
+      </section>
+      <section class="source-row">
+        <h2>Проверить сведения и маршрут</h2>
+        <p>Для адреса, текущего режима посещения и фотографий используйте карточку Яндекс Карт. Исторические сведения стоит дополнительно сверять с каталогом объектов культурного наследия и музейными публикациями.</p>
+        <a id="yandex-source-link" target="_blank" rel="noopener noreferrer">Поиск этого объекта в Яндекс Картах ↗</a>
+      </section>
+    </main>
+    <footer class="footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">У</span><span class="brand-name">УСТЮГ<span>ПУТЕВОДИТЕЛЬ</span></span></a><p>Путешествуйте бережно и уважайте правила посещения храмов.</p><span>© ПУТЕВОДИТЕЛЬ ПО ВЕЛИКОМУ УСТЮГУ</span></footer>
+    <script src="places-data.js"></script>
+    <script src="place.js"></script>
+  </body>
+</html>

@@ -1,26 +1,4 @@
-const places = [
-  { id:'assumption', name:'Успенский собор', kind:'temple', label:'Действующий собор · Соборное дворище', distance:'центр', lat:60.7614,lng:46.2997, year:'1652–1653', story:'Главный собор Великого Устюга и центральная точка красного дворища. Каменная церковь возведена вместо прежней деревянной Успенской соборной церкви. Внутри сохранилась атмосфера северного церковного центра.' },
-  { id:'prokopiy', name:'Прокопьевский собор', kind:'temple', label:'Действующий собор · Соборное дворище', distance:'центр', lat:60.7619,lng:46.3008, year:'1668', story:'Собор посвящён Великому Устюгу юродивому Прокопию. Он входит в ансамбль Соборного дворища и связан с одним из главных небесных покровителей города.' },
-  { id:'ioann', name:'Иоанно-Предтеченская церковь', kind:'temple', label:'Действующий храм · Соборное дворище', distance:'центр', lat:60.7616,lng:46.3020, year:'1689', story:'Изящная церковная постройка над юго-восточным краем Соборного дворища. Дополняла ансамбль и сохранила типичные для Вологодского края решения ярусного построения.' },
-  { id:'mikhailo', name:'Михайло-Архангельский монастырь', kind:'monastery', label:'Действующая обитель · центр города', distance:'0,8 км', lat:60.7596,lng:46.2983, year:'с XVII века', story:'Значимый монастырский комплекс Великого Устюга. Связывает археологическую память, церковную жизнь и панораму старого города. Режим посещения уточняйте заранее.' },
-  { id:'trinity', name:'Троице-Гледенский монастырь', kind:'monastery', label:'Действующая обитель · за городом', distance:'4 км', lat:60.7953,lng:46.3119, year:'основан 1524', story:'Основан преподобным Макарием Гледенским в начале XVI века. Стоит у живописного поворота Сухоны и сохраняет один из выразительных ансамблей окрестностей Великого Устюга.' },
-  { id:'voznesenie', name:'Церковь Вознесения Господня', kind:'temple', label:'Действующий храм · исторический центр', distance:'0,4 км', lat:60.7589,lng:46.3031, year:'1648', story:'Крупный приходской храм с богатой церковной историей. В период развития Великого Устюга Вознесенская церковь была важной точкой среди торговых и жилых улиц.' },
-  { id:'bogoyavlenie', name:'Богоявленская церковь', kind:'temple', label:'Действующий храм · набережная Сухоны', distance:'0,6 км', lat:60.7568,lng:46.3056, year:'1685', story:'Приходской храм Богоявления стоял у старых судоходных путей. Для туриста он интересен как часть речного фасада города и связь Устюга с Сухоной.' },
-  { id:'john-ustyug', name:'Церковь Иоанна Устюжского', kind:'temple', label:'Действующий храм · Текстильная сторона', distance:'0,7 км', lat:60.7561,lng:46.2984, year:'1693', story:'Посвящена Иоанну Устюжскому Блаженному — местному святому, чья память жива в устюжских преданиях. Храм связан с образом праведной жизни старого купеческого города.' },
-  { id:'simeon', name:'Церковь Симеона Столпника', kind:'temple', label:'Действующий храм · исторический центр', distance:'0,5 км', lat:60.7591,lng:46.2964, year:'XVIII век', story:'Небольшая приходская церковь с северной колористикой. Точка полезна для маршрута по малоизвестным переулкам и жилой застройке XVIII–XIX веков.' },
-  { id:'varlaam', name:'Церковь Варлаама Хутынского', kind:'temple', label:'Действующий храм · Ямская слобода', distance:'1 км', lat:60.7682,lng:46.2945, year:'1668', story:'Храм связывают с развитием Ямской слободы и дорогами из Устюга в вологодскую глубинку. Его облик дополняет маршрут по окраинным храмам.' },
-  { id:'george', name:'Церковь Великомученика Георгия', kind:'temple', label:'Действующий храм · георгиевская сторона', distance:'1,1 км', lat:60.7688,lng:46.3072, year:'XVII век', story:'Приходская церковь Георгия Победоносца отражает традицию названных воинских и уличных храмов. Рядом удобно включить прогулку вдоль тихих старых улиц.' },
-  { id:'sretenskaya', name:'Сретенская церковь', kind:'temple', label:'Действующий храм · у речных кварталов', distance:'0,8 км', lat:60.7552,lng:46.3021, year:'1680-е', story:'Храм в честь Сретения Господня относится к типу ранних приходских церквей города. Сохранившееся окружение помогает почувствовать плотность старой устюжской застройки.' },
-  { id:'spaso', name:'Спасо-Преображенская церковь', kind:'temple', label:'Действующий храм · бывшая монастырская территория', distance:'0,5 км', lat:60.7583,lng:46.2937, year:'1648', story:'Церковь связана с прошлым Спасо-Преображенского монастыря. Она поддерживала монастырскую и приходскую жизнь в этой части города.' },
-  { id:'nikolaevskaya', name:'Николаевская церковь', kind:'temple', label:'Действующий храм · Гостинодворская сторона', distance:'0,9 км', lat:60.7671,lng:46.3018, year:'1690-е', story:'Посвящена одному из почитаемых святых русской торговой культуры. Николаевский храм был естественной точкой маршрута купцов и приезжих гостей.' },
-  { id:'vlasievskaya', name:'Власиевская церковь', kind:'temple', label:'Действующий храм · старый посад', distance:'1 км', lat:60.7704,lng:46.3004, year:'1665', story:'Храм Святого Власия сохраняет приходскую историю северной окраины посадской застройки. Внутреннее убранство и режим посещения лучше уточнить до поездки.' },
-  { id:'vannogorod', name:'Ванногородская церковь Николая Чудотворца', kind:'temple', label:'Приходская церковь · Тихая сторона', distance:'1,3 км', lat:60.7715,lng:46.3065, year:'XVII век', story:'Малая приходская церковь раскрывает уличную ткань старого города вне Соборного дворища. Точка удобна для маршрута по тихим окраинным кварталам.' },
-  { id:'mikhail-mirskiy', name:'Церковь Михаила Архангела Мирского', kind:'temple', label:'Приходская церковь · к северу от центра', distance:'1,4 км', lat:60.7732,lng:46.2950, year:'1680-е', story:'Местная церковь с редким посвящением демонстрирует разнообразие приходских культов Великого Устюга XVII–XVIII веков.' },
-  { id:'chapel-suhona', name:'Часовня на Сухоне', kind:'chapel', label:'Памятное место · набережная', distance:'0,8 км', lat:60.7540,lng:46.3080, year:'современная', story:'Современный ориентир для остановки у воды. Часовня напоминает о речной истории города и помогает начать короткую прогулку вдоль Сухоны.' },
-  { id:'lost-market', name:'Храмовая площадь старого торга', kind:'lost', label:'Утраченный ансамбль · историческое место', distance:'центр', lat:60.7627,lng:46.2966, year:'утрачен', story:'Во внутреннем городе храмы соседствовали с торговыми улицами. Современная точка обозначает ориентировочное историческое место утрат, не точное положение конкретной постройки.' },
-  { id:'lost-river', name:'Речной храмовый участок', kind:'lost', label:'Утраченный объект · требует архивной сверки', distance:'0,7 км', lat:60.7554,lng:46.3064, year:'утрачен', story:'Место у Сухоны, где формировалась речная часть храмовой среды. Координата не утверждена как точное местоположение конкретного объекта.' },
-  { id:'lost-sloboda', name:'Храмы Ямской слободы', kind:'lost', label:'Утраченный ансамбль · Ямская слобода', distance:'1 км', lat:60.7660,lng:46.2940, year:'утрачены', story:'Ямская слобода была связана с дорогами и перевозками. Сохранились сведения о приходах и постройках, но полный план требует архивного сверения.' }
-];
+const places = window.UG_PLACES;
 
 const mapElement = document.querySelector('#map');
 const listElement = document.querySelector('#place-list');
@@ -49,7 +27,7 @@ function iconFor(kind) {
 function visiblePlaces() {
   const query = searchInput.value.trim().toLocaleLowerCase('ru');
   return places.filter((place) => {
-    const matchesFilter = activeFilter === 'all' || (activeFilter === 'temple' && (place.kind === 'temple' || place.kind === 'chapel')) || (activeFilter === 'monastery' && place.kind === 'monastery') || (activeFilter === 'lost' && place.kind === 'lost') || (activeFilter === 'saved' && saved.has(place.id));
+    const matchesFilter = activeFilter === 'all' || (activeFilter === 'temple' && (place.kind === 'temple' || place.kind === 'chapel')) || (activeFilter === 'monastery' && place.kind === 'monastery') || (activeFilter === 'saved' && saved.has(place.id));
     const matchesText = !query || `${place.name} ${place.label}`.toLocaleLowerCase('ru').includes(query);
     return matchesFilter && matchesText;
   });
@@ -63,15 +41,6 @@ function markerIcon(kind) {
     iconAnchor: [12, 24],
     popupAnchor: [0, -23]
   });
-}
-
-function openRelatedIcon(place) {
-  const shop = document.querySelector('#shop');
-  shop.dataset.relatedPlace = place.name;
-  const title = document.querySelector('#shop-related-title');
-  if (title) title.textContent = `Образы, связанные с местом: ${place.name}`;
-  shop.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  showToast(`Подборка к месту «${place.name}»`);
 }
 
 function selectPlace(id, pan = true) {
@@ -98,9 +67,11 @@ function renderPlaces() {
     button.dataset.id = place.id;
     button.innerHTML = `<button class="place-select" type="button"><span class="place-icon ${place.kind}">${iconFor(place.kind)}</span><span class="place-info"><strong></strong><span></span></span><span class="place-distance"></span></button><button class="place-save${saved.has(place.id) ? ' is-saved' : ''}" type="button" aria-label="${saved.has(place.id) ? 'Убрать из' : 'Добавить в'} избранное" aria-pressed="${saved.has(place.id)}">♡</button>`;
     button.querySelector('strong').textContent = place.name;
-    button.querySelector('.place-info span').textContent = `${place.label}${place.year ? ` · ${place.year}` : ''}`;
+    button.querySelector('.place-info span').textContent = `${place.label} · ${place.period}`;
     button.querySelector('.place-distance').textContent = place.distance;
-    button.querySelector('.place-select').addEventListener('click', () => selectPlace(place.id));
+    button.querySelector('.place-select').addEventListener('click', () => {
+      window.location.href = `place.html?id=${encodeURIComponent(place.id)}`;
+    });
     button.querySelector('.place-save').addEventListener('click', () => toggleSaved(place.id));
     listElement.append(button);
   });
@@ -130,13 +101,15 @@ function showFallbackPopup(place) {
   const story = document.createElement('p');
   title.textContent = place.name;
   label.textContent = place.label;
-  year.textContent = place.year ? `Дата / период: ${place.year}` : '';
-  story.textContent = place.story;
+  year.textContent = place.period;
+  story.textContent = place.detail;
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'popup-shop-link';
-  button.textContent = 'Смотреть связанный образ';
-  button.addEventListener('click', () => openRelatedIcon(place));
+  button.textContent = 'Открыть подробную страницу';
+  button.addEventListener('click', () => {
+    window.location.href = `place.html?id=${encodeURIComponent(place.id)}`;
+  });
   popup.append(title, label, year, story, button);
   popup.hidden = false;
 }
@@ -186,7 +159,7 @@ function initMap() {
   L.control.zoom({ position: 'bottomright' }).addTo(map);
   places.forEach((place) => {
     const marker = L.marker([place.lat, place.lng], { icon: markerIcon(place.kind) }).addTo(map);
-    marker.bindPopup(`<strong>${place.name}</strong><span>${place.label}</span><span>${place.story}</span><button type="button" class="popup-shop-link" data-place="${place.id}">Смотреть связанный образ</button>`);
+    marker.bindPopup(`<strong>${place.name}</strong><span>${place.label}</span><span>${place.period}</span><button type="button" class="popup-shop-link" data-place="${place.id}">Открыть подробную страницу</button>`);
     marker.on('click', () => {
       activePlaceId = place.id;
       document.querySelectorAll('.place-item').forEach((item) => item.classList.toggle('active', item.dataset.id === place.id));
@@ -200,7 +173,7 @@ function initMap() {
     if (link) {
       link.addEventListener('click', () => {
         const place = places.find((item) => item.id === link.dataset.place);
-        if (place) openRelatedIcon(place);
+        if (place) window.location.href = `place.html?id=${encodeURIComponent(place.id)}`;
       });
     }
   });
@@ -240,13 +213,13 @@ document.querySelector('#map-locate').addEventListener('click', () => {
           showToast('Показано ваше положение');
         },
         () => {
-          map.fitBounds(places.filter((place) => place.kind !== 'lost').map((place) => [place.lat, place.lng]), { padding: [35, 35] });
+          map.fitBounds(places.map((place) => [place.lat, place.lng]), { padding: [35, 35] });
           showToast('Показан весь маршрут по городу');
         },
         { enableHighAccuracy: true, timeout: 7000 }
       );
     } else {
-      map.fitBounds(places.filter((place) => place.kind !== 'lost').map((place) => [place.lat, place.lng]), { padding: [35, 35] });
+      map.fitBounds(places.map((place) => [place.lat, place.lng]), { padding: [35, 35] });
     }
   }
   else {
@@ -284,11 +257,11 @@ document.querySelectorAll('.route-action').forEach((button) => {
     const sets = {
       heart: ['assumption', 'prokopiy', 'john'],
       monasteries: ['mikhailo', 'trinity', 'spaso'],
-      lost: ['lost-market', 'lost-river']
+      lost: ['assumption', 'prokopiy', 'voznesenie']
     };
     const routePlaces = sets[route].map((id) => places.find((place) => place.id === id));
     const toast = document.querySelector('#route-toast');
-    toast.textContent = `Маршрут: ${routePlaces.map((place) => place.name).join(' → ')}. Это ориентировочная подборка — проверьте расстояния и доступность перед выходом.`;
+    toast.textContent = `${route === 'lost' ? 'Соборное дворище' : 'Маршрут'}: ${routePlaces.map((place) => place.name).join(' → ')}. Метки на схеме ориентировочные — сверяйте адрес и доступность в Яндекс Картах.`;
     toast.classList.add('show');
     if (map) {
       const coords = routePlaces.map((place) => [place.lat, place.lng]);

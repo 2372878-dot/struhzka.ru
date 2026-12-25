@@ -1,0 +1,33 @@
+.place-detail { padding-top: 37px; padding-bottom: 70px; }
+.back-link { display: inline-block; margin-bottom: 34px; color: var(--green); font-size: 11px; }
+.detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(330px, .82fr); gap: 48px; align-items: start; }
+.detail-copy { padding: 18px 0 0; }
+.detail-copy h1 { max-width: 720px; margin: 18px 0 12px; font: 500 clamp(38px, 5vw, 58px)/1.08 var(--serif); letter-spacing: -.03em; }
+.detail-kicker { color: #777d74; font-size: 12px; line-height: 1.65; }
+.detail-period { margin-top: 26px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--green); font: 15px var(--serif); }
+.detail-story { max-width: 650px; color: #424a43; font-size: 14px; line-height: 1.9; white-space: pre-line; }
+.accuracy-note { max-width: 650px; margin-top: 26px; padding-left: 13px; border-left: 2px solid var(--gold); color: #87897f; font-size: 10px; line-height: 1.75; }
+.detail-map-card { padding: 11px; border: 1px solid var(--line); background: #faf8f3; }
+.detail-map-heading { display: flex; justify-content: space-between; padding: 7px 4px 11px; color: #898a7e; font-size: 8px; letter-spacing: .14em; }
+.detail-map-card iframe { display: block; width: 100%; height: 330px; border: 0; background: #e7e5da; }
+.yandex-photo-link { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-top: 11px; padding: 12px 13px; background: var(--green); color: #f5f2ea; font-size: 10px; line-height: 1.5; }
+.detail-map-card > p { margin: 10px 4px 2px; color: #898d83; font-size: 9px; line-height: 1.6; }
+.workshop-prompt { margin-top: 60px; padding: 30px 34px; display: flex; justify-content: space-between; gap: 28px; align-items: center; background: var(--green-dark); color: #f1efe6; }
+.workshop-prompt h2 { margin: 12px 0 8px; font: 500 26px/1.2 var(--serif); }
+.workshop-prompt p { max-width: 610px; margin: 0; color: #bcc4b9; font-size: 10px; line-height: 1.75; }
+.workshop-button { flex: none; padding: 12px 16px; border: 1px solid rgba(220,205,166,.55); color: #e9dfc2; font-size: 10px; }
+.workshop-button span { margin-left: 13px; }
+.source-row { max-width: 740px; padding-top: 35px; }
+.source-row h2 { font: 500 24px var(--serif); }
+.source-row p { color: #767d75; font-size: 11px; line-height: 1.8; }
+.source-row a { display: inline-block; margin-top: 7px; color: var(--green); font-size: 10px; border-bottom: 1px solid var(--gold); padding-bottom: 5px; }
+@media (max-width: 760px) {
+  .place-detail { padding-top: 25px; padding-bottom: 45px; }
+  .back-link { margin-bottom: 20px; }
+  .detail-grid { grid-template-columns: 1fr; gap: 25px; }
+  .detail-copy { padding-top: 0; }
+  .detail-copy h1 { font-size: 39px; }
+  .detail-map-card iframe { height: 280px; }
+  .workshop-prompt { margin-top: 38px; padding: 23px 20px; align-items: flex-start; flex-direction: column; }
+  .workshop-prompt h2 { font-size: 23px; }
+}

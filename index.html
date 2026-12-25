@@ -75,15 +75,14 @@
               <button class="filter-chip selected" data-filter="all" type="button">Все <span id="all-count">0</span></button>
               <button class="filter-chip" data-filter="temple" type="button">Храмы</button>
               <button class="filter-chip" data-filter="monastery" type="button">Монастыри</button>
-              <button class="filter-chip" data-filter="lost" type="button">Утраченные</button>
             </div>
             <div class="places-title"><span>МЕСТА РЯДОМ</span><span id="visible-count"></span></div>
             <div class="place-list" id="place-list" aria-live="polite"></div>
-            <p class="data-note">Пилотная подборка, не полный исторический реестр. Координаты и доступность уточняйте перед поездкой; архивные точки требуют проверки по источникам.</p>
+            <p class="data-note">Подборка главных исторических объектов, не полный реестр. Метки на обзорной схеме ориентировочные: откройте карточку места и уточните точный адрес в Яндекс Картах. Доступ внутрь и расписание проверяйте у прихода.</p>
           </aside>
           <div class="map-frame">
             <div id="map" role="application" aria-label="Карта храмов и монастырей Великого Устюга"></div>
-            <div class="map-legend"><span class="legend-dot"></span> Храм <span class="legend-dot monastery-dot"></span> Монастырь <span class="legend-dot lost-dot"></span> Утраченный</div>
+            <div class="map-legend"><span class="legend-dot"></span> Храм <span class="legend-dot monastery-dot"></span> Монастырь</div>
             <button class="map-locate" id="map-locate" type="button" aria-label="Показать весь город" title="Показать весь город">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="6"/></svg>
             </button>
@@ -138,8 +137,8 @@
           <article class="route-card route-extra">
             <div class="route-art bell-art" aria-hidden="true"><span class="bell-shape">◉</span><span class="art-caption">НЕСПЕШНО · В ЛЮБОЕ ВРЕМЯ</span></div>
             <div class="route-meta"><span>СВОБОДНЫЙ МАРШРУТ</span><span>·</span><span>ПО ВАШЕМУ ТЕМПУ</span></div>
-            <h3>Следы утраченного</h3>
-            <p>Места, где когда-то стояли храмы, и что сохранила о них память города.</p>
+            <h3>Соборное дворище</h3>
+            <p>Три главных остановки рядом: соборы, церковная история и вид на Сухону.</p>
             <button class="route-action" type="button" data-route="lost">Посмотреть маршрут <span>↗</span></button>
           </article>
         </div>
@@ -186,6 +185,7 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="places-data.js"></script>
     <script src="app.js"></script>
   </body>
 </html>
